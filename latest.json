@@ -1,7 +1,7 @@
 {
-  "version": "0.8.1",
-  "build": 35,
-  "url": "https://github.com/ThenaAI/celesa-releases/releases/download/v0.8.1/Celesa-0.8.1.dmg",
-  "sha256": "f0be72b15162df7a02c15560abbbdb6946bd30161172959b8bbd18d4d7f64caa",
-  "notes": "- Setup now asks for the camera (Mac): a new last step, \"Help Celesa read your lips\", takes one agreement and the camera permission. Then Celesa learns your lips while you dictate, and the video stays on your Mac. \"Not now\" skips it. If you set up Celesa before this, you see just this step once after updating"
+  "version": "0.8.2",
+  "build": 46,
+  "url": "https://github.com/ThenaAI/celesa-releases/releases/download/v0.8.2/Celesa-0.8.2.dmg",
+  "sha256": "eaac1f9c3c1b66d5812cd8b87dec7cb35db49a72c8d418dfc0db6377962fbd24",
+  "notes": "- Fixed crashes (Mac): Celesa could quit when you pressed the hotkey right after the microphone changed (AirPods connecting, a new input picked), or when another app was using the camera while it learned your lips. Now it says \"The microphone changed. Try again.\" or skips that lip clip\n- More accurate typing, from a review of real dictations: \"go\" no longer becomes \"GEO\", sentence starts keep their capital, and dictionary rules can't loop or rewrite everyday words. If the clean-up drops a word, adds one or swaps I/you, Celesa types your own words instead. Leftover \"uh\" is removed\n- History keeps your last 2,000 dictations (the window still shows 50), so accuracy can be checked over weeks\n- The built-in speech engine no longer includes its unused web page"
 }
