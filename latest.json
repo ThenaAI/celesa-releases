@@ -1,7 +1,7 @@
 {
-  "version": "0.8.2",
-  "build": 46,
-  "url": "https://github.com/ThenaAI/celesa-releases/releases/download/v0.8.2/Celesa-0.8.2.dmg",
-  "sha256": "6e6591bb82eedb29b4616049a507865ff321f891408a359fbf492d71d6209792",
-  "notes": "- Fixed crashes (Mac): Celesa could quit when you pressed the hotkey right after the microphone changed (AirPods connecting, a new input picked), or when another app was using the camera while it learned your lips. Now it says \"The microphone changed. Try again.\" or skips that lip clip\n- More accurate typing, from a review of real dictations: \"go\" no longer becomes \"GEO\", sentence starts keep their capital, and dictionary rules can't loop or rewrite everyday words. If the clean-up drops a word, adds one or swaps I/you, Celesa types your own words instead. Leftover \"uh\" is removed\n- History keeps your last 2,000 dictations (the window still shows 50), so accuracy can be checked over weeks\n- The built-in speech engine no longer includes its unused web page"
+  "version": "0.8.3",
+  "build": 48,
+  "url": "https://github.com/ThenaAI/celesa-releases/releases/download/v0.8.3/Celesa-0.8.3.dmg",
+  "sha256": "737ce9162b7c99c11e462f78e44cc3e69262ce4ef4a4a4afd99b10558d53bc57",
+  "notes": "- \"go\" no longer turns into \"GEO\" (or any other capitals word you didn't say): the clean-up sometimes copied a dictionary word in place of an everyday one. Spelled-out letters (\"W S L\") still become \"WSL\"\n- When Celesa types your own words (because the clean-up changed your meaning), a sentence that began with \"uh\" or \"um\" now starts with a capital, and a small word said twice by accident (\"I I\", \"the the\") is typed once"
 }
